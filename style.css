@@ -1,0 +1,42 @@
+ul{
+    display: flex;
+    margin: 0% 60px;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+
+}
+a{
+  text-decoration: none; 
+  color: aliceblue;
+  border-radius: 30px;
+  
+}
+button{
+    background-color: white;
+}
+button{
+    background-color: #9D4EDD;
+    border-radius: 25px;
+    border: none;
+    font-size: 20px;
+    padding: 10px 20px ;
+    color: white;
+}
+body{
+    background-image: url(./image\ 39.png);
+    background-color: #390b5b;
+    color: white;
+}
+#sub-color1{
+    color: #9D4EDD;
+}
+#sub-color{
+    color: #9D4EDD;
+}
+.hero-sec{
+    display: flex;
+    justify-content: space-around;
+    align-items: self-start;
+
+}
